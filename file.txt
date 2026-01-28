@@ -1,0 +1,13 @@
+my-portfolio/
+├── README.md
+├── retail-site-analyzer/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── .streamlit/
+│   │   └── secrets.toml.example
+│   ├── docs/
+│   │   ├── API_SETUP.md
+│   │   └── USER_GUIDE.md
+│   ├── assets/
+│   │   └── screenshots/
+│   └── .gitignore

@@ -1,0 +1,16 @@
+# Rename this file to secrets.toml and add your API keys
+# DO NOT commit the actual secrets.toml file to GitHub
+
+[secrets]
+# US Census Bureau API Key (free at https://api.census.gov/data/key_signup.html)
+CENSUS_API_KEY = "your_census_api_key_here"
+
+# Google Places API Key (https://developers.google.com/places/web-service/get-api-key)
+GOOGLE_PLACES_API_KEY = "your_google_places_api_key_here"
+
+# ESRI Developer Account (https://developers.arcgis.com/)
+ESRI_CLIENT_ID = "your_esri_client_id_here"
+ESRI_CLIENT_SECRET = "your_esri_client_secret_here"
+
+# Walk Score API Key (optional - https://www.walkscore.com/professional/api.php)
+WALKSCORE_API_KEY = "your_walkscore_api_key_here"
